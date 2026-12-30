@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="234.05679066405574" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="234.05679066405574" y="0" width="95.80069728848886" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="329.8574879525446" y="0" width="48.941692801664125" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="378.79918075420875" y="0" width="40.59346577863047" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="419.3926465328392" y="0" width="31.89675744855523" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="451.28940398139446" y="0" width="6.937774665934627" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="458.2271786473291" y="0" width="1.3424839825194814" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="459.56966262984855" y="0" width="0.4303373701514771" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="234.3191151235182" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="234.3191151235182" y="0" width="95.68943779997284" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="330.00855292349104" y="0" width="48.884853677708435" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="378.8934066011995" y="0" width="40.54632198565762" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="419.4397285868571" y="0" width="31.859791567854746" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="451.29952015471184" y="0" width="6.929717383653612" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="458.22923753836545" y="0" width="1.3409248698463632" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="459.5701624082118" y="0" width="0.4298375917881923" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -40,8 +40,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>84 MB</div>
-                                <div>50.88%</div>
+                                <div>84.2 MB</div>
+                                <div>50.94%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -53,7 +53,7 @@
                             </div>
                             <small>
                                 <div>17.5 MB</div>
-                                <div>10.64%</div>
+                                <div>10.63%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -91,7 +91,7 @@
                             </div>
                             <small>
                                 <div>34.4 MB</div>
-                                <div>20.83%</div>
+                                <div>20.8%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -103,7 +103,7 @@
                             </div>
                             <small>
                                 <div>14.5 MB</div>
-                                <div>8.82%</div>
+                                <div>8.81%</div>
                             </small>
                         </div>
                         <div class="field language details">
